@@ -397,6 +397,10 @@ header {
   .middle {
     flex: 1;
 
+    > .el-menu--horizontal {
+      background-color: var(--el-bg-color-overlay);
+    }
+
     .menu-title {
       margin-left: 4px;
     }

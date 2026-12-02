@@ -738,11 +738,11 @@ function action(sectionID, sectionData) {
   }
 }
 
-// 万维广告位
-.advertising {
-  position: fixed;
-  bottom: 15px;
-  left: 10px;
-  width: 200px;
-}
+//// 万维广告位
+//.advertising {
+//  position: fixed;
+//  bottom: 15px;
+//  left: 10px;
+//  width: 200px;
+//}
 </style>

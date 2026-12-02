@@ -2,7 +2,7 @@
   <div v-title="articleData.title+'-'+siteName">
     <section class="detail">
       <!--    万维广告位-->
-      <div class="wwads-cn wwads-vertical wwads-sticky advertising" data-id="259"></div>
+<!--      <div class="wwads-cn wwads-vertical wwads-sticky advertising" data-id="259"></div>-->
       <NavMenu></NavMenu>
       <div class="detail-page">
         <div class="detail-left animate__animated animate__fadeInLeft">

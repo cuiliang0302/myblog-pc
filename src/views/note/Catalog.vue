@@ -85,6 +85,8 @@ onActivated(() => {
   background-color: var(--el-bg-color-overlay);
 
   .el-tree {
+    background-color: var(--el-bg-color-overlay);
+
     .el-tree-node {
       padding: 10px 0;
     }
